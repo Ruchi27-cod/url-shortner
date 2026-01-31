@@ -1,0 +1,11 @@
+# Go
+bin/
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
